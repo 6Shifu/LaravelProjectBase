@@ -6,3 +6,4 @@ cmd:
 .env-->
 cmd:
 --> cp .env.example .env
+ciganyka
